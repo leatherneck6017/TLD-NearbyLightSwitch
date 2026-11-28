@@ -67,10 +67,20 @@ namespace NearbyLightSwitch
             if (InputManager.instance == null)
                 return;
 
+            // a focused text box (Crafting Search, Mod Settings fields and search) owns the keyboard
+            if (UIInput.selection != null)
+                return;
+
             KeyCode key = Settings.settings.toggleKey;
             if (key == KeyCode.None)
                 return;
             if (!InputManager.GetKeyDown(InputManager.m_CurrentContext, key))
+                return;
+
+            // inventory, map, journal, crafting, pause, and other overlay panels
+            if (InterfaceManager.IsOverlayActiveImmediate() || InterfaceManager.IsPanelLoadingEnabledOrLoading())
+                return;
+            if (CinematicManager.s_IsCutsceneActive)
                 return;
 
             TryToggleNearest();
