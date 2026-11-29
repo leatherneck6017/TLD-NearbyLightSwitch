@@ -25,14 +25,26 @@ This mod does not turn the lights on by itself. It needs House Lights (originall
 
 1. Install MelonLoader v0.7.2 for The Long Dark if you have not already.
 2. Install ModSettings and House Lights if you have not already.
-3. Place `NearbyLightSwitch.dll` into your game's `Mods` folder (for example, `E:\SteamLibrary\steamapps\common\TheLongDark\Mods`).
+3. Copy the `NearbyLightSwitch` folder into your game's `Mods` folder (for example, `E:\SteamLibrary\steamapps\common\TheLongDark\Mods`), so it looks like this:
+
+   ```
+   TheLongDark
+   └── Mods
+       └── NearbyLightSwitch
+           ├── NearbyLightSwitch.dll
+           └── manifest.json
+   ```
+
+   MelonLoader only loads a mod in a subfolder when `manifest.json` is next to the DLL, so keep both files together.
+
+   If you already have a loose `NearbyLightSwitch.dll` sitting directly in `Mods`, delete that file so MelonLoader does not load both copies. If a `Mods/NearbyLightSwitch` folder is already there from earlier testing, copy the new files into it rather than replacing the folder; that folder also holds your per-scene light state (`<save>-<id>.json`).
 4. Launch the game.
 
 If House Lights is missing, NearbyLightSwitch logs one warning and stays idle.
 
 ## Settings
 
-Open Options > Mod Settings > Nearby Light Switch.
+Open OPTIONS > MOD SETTINGS > NEARBY LIGHT SWITCH.
 
 - **Enabled** (default on): the keybind toggles the nearest switch in reach. Per-scene save and paddle sync still run when this is off, so lights stay as you left them.
 - **Toggle key** (default L): the key that toggles the nearest switch. L is not a vanilla bind in 2.60; change it if you have remapped something to L.
@@ -49,9 +61,9 @@ House Lights was created by [Xpazeman](https://github.com/Xpazeman/tld-house-lig
 ## Building from Source
 
 1. Clone or open the project in Visual Studio / .NET SDK targeting `net6.0`.
-2. Update `TLDPath` in `NearbyLightSwitch.csproj` to point to your The Long Dark installation directory (currently set to `E:\SteamLibrary\steamapps\common\TheLongDark`).
+2. Update `TLDPath` in `src/NearbyLightSwitch/NearbyLightSwitch.csproj` to point to your The Long Dark installation directory (currently set to `E:\SteamLibrary\steamapps\common\TheLongDark`).
 3. Build the project so references from `$(TLDPath)\MelonLoader\net6\*.dll` and `$(TLDPath)\MelonLoader\Il2CppAssemblies\*.dll` resolve, along with `$(TLDPath)\Mods\ModSettings.dll`.
-4. On a successful build, `BuildActions.targets` copies `NearbyLightSwitch.dll` into your game's `Mods` folder automatically.
+4. On a successful build, `BuildActions.targets` copies `NearbyLightSwitch.dll` and `manifest.json` into `Mods\NearbyLightSwitch\` automatically.
 
 ## Issues
 

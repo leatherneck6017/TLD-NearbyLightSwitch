@@ -1,3 +1,7 @@
 <Solution>
-  <Project Path="NearbyLightSwitch.csproj" />
+  <Folder Name="/Solution Items/">
+    <File Path="CHANGELOG.md" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="src/NearbyLightSwitch/NearbyLightSwitch.csproj" />
 </Solution>
