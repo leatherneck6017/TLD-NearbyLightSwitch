@@ -1,5 +1,7 @@
 # NearbyLightSwitch
 
+<img width="960" height="540" alt="Nearby Light Switch" src="imgs/thumbnail.png" />
+
 Ever walk into a dark cabin, know the light switch is right there on the wall, and still have to burn a match just to find it? NearbyLightSwitch is here to help!
 
 NearbyLightSwitch is a small companion to [House Lights](https://github.com/DemonBunnyBon/tld-house-lights) for The Long Dark. It adds a keybind that toggles the nearest House Lights switch when you are within reach of it, so you do not have to hunt for the switch in the dark. It also remembers whether the lights were on in each scene and restores that when you come back.
