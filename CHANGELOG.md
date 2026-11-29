@@ -2,7 +2,7 @@
 
 All notable changes to **NearbyLightSwitch** will be documented in this file.
 
-## [1.0.0] - 25-Nov-26
+## [1.0.0] - 28-Nov-26
 
 ### Added
 
