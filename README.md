@@ -1,5 +1,8 @@
 # NearbyLightSwitch
 
+[![Total Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-NearbyLightSwitch/total.svg?label=total%20downloads)](https://github.com/leatherneck6017/TLD-NearbyLightSwitch/releases)
+[![Latest Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-NearbyLightSwitch/latest/total.svg?label=latest%20downloads)](https://github.com/leatherneck6017/TLD-NearbyLightSwitch/releases/latest)
+
 <img width="960" height="540" alt="Nearby Light Switch" src="imgs/thumbnail.png" />
 
 Ever walk into a dark cabin, know the light switch is right there on the wall, and still have to burn a match just to find it? NearbyLightSwitch is here to help!
