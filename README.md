@@ -21,7 +21,7 @@ This mod does not turn the lights on by itself. It needs House Lights (originall
 
 ## Requirements
 
-- The Long Dark (tested on v2.60)
+- The Long Dark (tested on v2.61)
 - MelonLoader v0.7.2
 - ModSettings
 - [House Lights](https://github.com/DemonBunnyBon/tld-house-lights) (2.9.x recommended)
